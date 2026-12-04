@@ -2,6 +2,64 @@
   "name": "Decypt AltSource",
   "identifier": "dev.rithikgoodboi17.decypt-altsource",
   "sourceURL": "https://raw.githubusercontent.com/rithikgoodboi17/decypt-altsource/main/source.json",
-  "apps": [],
-  "news": []
+  "subtitle": "Curated open-source iOS apps from official developer releases",
+  "apps": [
+    {
+      "name": "iSH",
+      "bundleIdentifier": "app.ish.iSH",
+      "developerName": "Theodore Dubois and contributors",
+      "iconURL": "https://ish.app/assets/icon-full.png",
+      "tintColor": "000000",
+      "subtitle": "Linux shell for iOS",
+      "localizedDescription": "iSH is a project to get a Linux shell environment running locally on your iOS device, using a usermode x86 emulator.",
+      "screenshotURLs": [
+        "https://ish.app/assets/front-iphone-full.png"
+      ],
+      "versions": [
+        {
+          "version": "Build 813",
+          "date": "2026-08-22T06:12:33+00:00",
+          "localizedDescription": "Official automated daily build. This is a pre-release build.",
+          "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
+          "size": 4602446
+        }
+      ],
+      "appPermissions": {}
+    },
+    {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "developerName": "osy",
+      "iconURL": "https://alt.getutm.app/icon.png",
+      "tintColor": "#1a2cc2",
+      "subtitle": "Virtual machines for iOS (with JIT support)",
+      "localizedDescription": "UTM is a full featured virtual machine host for iOS. It allows you to run Windows, Android, Linux and more on your iPhone and iPad. This version requires JIT for best performance. Free and open source.",
+      "screenshotURLs": [
+        "https://alt.getutm.app/screen0.png",
+        "https://alt.getutm.app/screen1.png",
+        "https://alt.getutm.app/screen2.png"
+      ],
+      "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-11-18T09:03:04Z",
+          "localizedDescription": "Official UTM release. Requires JIT for fast emulation. The UTM SE edition is slower and does not require JIT.",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
+          "size": 150730029,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {}
+    }
+  ],
+  "news": [
+    {
+      "title": "Curated feed: official releases only",
+      "identifier": "dev.rithikgoodboi17.decypt-altsource.policy",
+      "caption": "Apps are linked directly to official developer-hosted IPA releases. No decrypted commercial apps or third-party repackaged binaries are mirrored.",
+      "date": "2026-12-04T00:00:00Z",
+      "tintColor": "#16A34A",
+      "url": "https://github.com/rithikgoodboi17/decypt-altsource"
+    }
+  ]
 }
